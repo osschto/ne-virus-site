@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameVault - Игровой портал</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">🎮</span>
+            <span class="logo-text">GameVault</span>
+        </div>
+        <nav class="nav">
+            <a href="#home" class="nav-link active">Главная</a>
+            <a href="#features" class="nav-link">О лаунчере</a>
+            <a href="#games" class="nav-link">Игры</a>
+            <a href="#news" class="nav-link">Новости</a>
+            <a href="#support" class="nav-link">Поддержка</a>
+        </nav>
+
+        <div class="header-user">
+            <button class="login-btn" id="openLogin">Войти</button>
+
+            <!-- Профиль, по умолчанию скрыт -->
+            <div class="user-profile hidden" id="userProfile">
+                <div class="user-avatar">GV</div>
+                <div class="user-info">
+                    <div class="user-name" id="userName">Player</div>
+                    <div class="user-status">Online</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Единый центр для твоих игр</span>
+                <span class="title-main">GAMEVAULT LAUNCHER</span>
+            </h1>
+            <p class="hero-subtitle">
+                Установи лаунчер и античит Vault — запускай игры в один клик,
+                соревнуйся в рейтингах и будь защищён от читеров.
+            </p>
+
+            <!-- Ключевые фичи -->
+            <div class="hero-features">
+                <div class="hero-feature-item">
+                    <span class="hero-feature-icon">⚡</span>
+                    <div>
+                        <h3>Мгновенный доступ</h3>
+                        <p>Все игры в одном месте: автологин, облачные сохранения, быстрые обновления.</p>
+                    </div>
+                </div>
+                <div class="hero-feature-item">
+                    <span class="hero-feature-icon">🛡</span>
+                    <div>
+                        <h3>VaultGuardian Anti‑Cheat</h3>
+                        <p>Защита от читеров в реальном времени и безопасная игровая среда.</p>
+                    </div>
+                </div>
+                <div class="hero-feature-item">
+                    <span class="hero-feature-icon">🏆</span>
+                    <div>
+                        <h3>Сезонные события</h3>
+                        <p>Еженедельные турниры, задания и награды за активность.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-buttons">
+                <button class="btn-primary" id="downloadLauncherBtn">
+                    <span>⬇️ Скачать лаунчер</span>
+                    <small>Windows • x64</small>
+                </button>
+                <button class="btn-primary btn-secondary-download" id="downloadAnticheatBtn">
+                    <span>🛡 Скачать античит</span>
+                    <small>Рекомендуется для онлайн‑игр</small>
+                </button>
+                <a href="#features" class="btn-secondary">Подробнее о возможностях</a>
+            </div>
+
+            <!-- Системные требования / инфо -->
+            <div class="hero-meta">
+                <div class="meta-item">
+                    <span>Минимальные требования:</span>
+                    <p>Windows 10 / 2 GB RAM / 500 MB свободного места</p>
+                </div>
+                <div class="meta-item">
+                    <span>Поддержка лаунчера:</span>
+                    <p>Автообновления, проверка файлов, защита от взлома клиента</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Правая часть: карточка лаунчера -->
+        <div class="hero-showcase">
+            <div class="launcher-card">
+                <div class="launcher-header">
+                    <span class="launcher-logo">GV</span>
+                    <div class="launcher-info">
+                        <h3>VaultLauncher</h3>
+                        <p>Статус: <span class="status-ok">Готов к установке</span></p>
+                    </div>
+                </div>
+
+                <ul class="launcher-list">
+                    <li><span>📥</span> Установка игр в один клик</li>
+                    <li><span>🔄</span> Автообновление клиента и игр</li>
+                    <li><span>☁️</span> Облачные сохранения и настройки</li>
+                    <li><span>👥</span> Список друзей и внутренняя переписка</li>
+                    <li><span>📊</span> Статистика по времени в играх</li>
+                </ul>
+
+                <div class="launcher-footer">
+                    <div class="launcher-badge">Версия 1.0.3</div>
+                    <div class="launcher-size">Размер: ~15 МБ</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <h2 class="section-title">🚀 Возможности VaultLauncher и VaultGuardian</h2>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Единый лаунчер</h3>
+                <p>
+                    GameVault Launcher объединяет все игры в одном окне. Не нужно искать ярлыки,
+                    помнить пароли и обновлять каждую игру вручную — всё делается автоматически.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Безопасный античит</h3>
+                <p>
+                    VaultGuardian работает на низком уровне системы, отслеживая подозрительную активность,
+                    не мешая обычным программам и не нагружая ПК.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Игровой профиль</h3>
+                <p>
+                    Общая статистика по играм, достижениям и времени в онлайне. Сравнивай прогресс
+                    с друзьями и участвуйте в общих мероприятиях.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Оповещения и события</h3>
+                <p>
+                    Лаунчер уведомит о новых турнирах, бесплатных выходных и крупных обновлениях —
+                    ты ничего не пропустишь.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Гибкие обновления</h3>
+                <p>
+                    Фоновое скачивание патчей, докачка после обрыва, проверка и восстановление
+                    повреждённых файлов игры.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Приоритет производительности</h3>
+                <p>
+                    VaultLauncher и VaultGuardian оптимизированы так, чтобы не отнимать FPS во время игры
+                    и не забивать оперативную память.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section class="games-section" id="games">
+        <h2 class="section-title">🎮 Популярные игры</h2>
+        
+        <div class="games-filter">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="action">Экшен</button>
+            <button class="filter-btn" data-filter="rpg">RPG</button>
+            <button class="filter-btn" data-filter="strategy">Стратегии</button>
+        </div>
+        
+        <div class="games-grid">
+            <div class="game-card" data-category="action">
+                <div class="game-image">⚔️</div>
+                <div class="game-badge hot">HOT</div>
+                <div class="game-info">
+                    <h3>Shadow Warriors</h3>
+                    <span class="game-rating">⭐ 4.8</span>
+                    <div class="game-price">
+                        <span class="price-old">$59.99</span>
+                        <span class="price-new">$29.99</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="game-card" data-category="rpg">
+                <div class="game-image">🧙</div>
+                <div class="game-badge new">NEW</div>
+                <div class="game-info">
+                    <h3>Mystic Realms</h3>
+                    <span class="game-rating">⭐ 4.9</span>
+                    <div class="game-price">
+                        <span class="price-new">$49.99</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="game-card" data-category="strategy">
+                <div class="game-image">🏰</div>
+                <div class="game-info">
+                    <h3>Empire Builder</h3>
+                    <span class="game-rating">⭐ 4.7</span>
+                    <div class="game-price">
+                        <span class="price-new">$39.99</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="game-card" data-category="action">
+                <div class="game-image">🔫</div>
+                <div class="game-badge free">FREE</div>
+                <div class="game-info">
+                    <h3>Cyber Strike</h3>
+                    <span class="game-rating">⭐ 4.5</span>
+                    <div class="game-price">
+                        <span class="price-free">Бесплатно</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section" id="news">
+        <h2 class="section-title">📰 Новости</h2>
+        
+        <div class="news-grid">
+            <div class="news-card">
+                <div class="news-icon">🎉</div>
+                <div class="news-content">
+                    <span class="news-date">15 Дек</span>
+                    <h3>Зимний фестиваль 2024</h3>
+                    <p>Скидки до 80% на лучшие игры!</p>
+                </div>
+            </div>
+            
+            <div class="news-card">
+                <div class="news-icon">🚀</div>
+                <div class="news-content">
+                    <span class="news-date">12 Дек</span>
+                    <h3>Обновление лаунчера</h3>
+                    <p>Новые функции и улучшения.</p>
+                </div>
+            </div>
+            
+            <div class="news-card">
+                <div class="news-icon">🏆</div>
+                <div class="news-content">
+                    <span class="news-date">10 Дек</span>
+                    <h3>Турнир с призами $100K</h3>
+                    <p>Регистрация уже открыта!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support-section" id="support">
+        <h2 class="section-title">🛠️ Поддержка</h2>
+        
+        <div class="support-container">
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Как скачать лаунчер?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Нажмите кнопку "Скачать лаунчер" на главной странице и следуйте инструкциям установщика.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Как вернуть деньги?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Возврат возможен в течение 14 дней, если вы играли менее 2 часов.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Игра не запускается?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Обновите драйверы видеокарты и запустите игру от имени администратора.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-box">
+                <h3>Связаться с нами</h3>
+                <div class="contact-item">
+                    <span>📧</span>
+                    <span>support@gamevault.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>💬</span>
+                    <span>Discord: gamevault</span>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <span>Чат 24/7</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="loginModal">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-logo">🎮</span>
+                <h2>Вход в GameVault</h2>
+            </div>
+            <form class="auth-form" id="loginForm">
+                <div class="input-group">
+                    <input id="loginUsername" type="text" placeholder="Имя пользователя" required>
+                </div>
+                <div class="input-group">
+                    <input id="loginPassword" type="password" placeholder="Пароль" required>
+                </div>
+                <button type="submit" class="submit-btn">Войти</button>
+            </form>
+            <p class="modal-switch">Нет аккаунта? <a href="#" id="showRegister">Регистрация</a></p>
+        </div>
+
+        <div class="modal hidden" id="registerModal">
+            <button class="modal-close" id="closeRegister">&times;</button>
+            <div class="modal-header">
+                <span class="modal-logo">🎮</span>
+                <h2>Регистрация</h2>
+            </div>
+            <form class="auth-form" id="registerForm">
+                <div class="input-group">
+                    <input id="regUsername" type="text" placeholder="Имя пользователя" required>
+                </div>
+                <div class="input-group">
+                    <input id="regEmail" type="email" placeholder="Email" required>
+                </div>
+                <div class="input-group">
+                    <input id="regPassword" type="password" placeholder="Пароль (мин. 6 символов)" required>
+                </div>
+                <button type="submit" class="submit-btn">Создать аккаунт</button>
+            </form>
+            <p class="modal-switch">Есть аккаунт? <a href="#" id="showLogin">Войти</a></p>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <span class="notification-icon">✓</span>
+        <span class="notification-text">Успешно!</span>
+    </div>
+
+    <!-- Download Modal -->
+    <div class="download-modal" id="downloadModal">
+        <div class="download-content">
+            <div class="download-icon">📥</div>
+            <h3>Загрузка начата!</h3>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">🎮 GameVault</div>
+            <div class="footer-links">
+                <a href="#home">Главная</a>
+                <a href="#features">О лаунчере</a>
+                <a href="#games">Игры</a>
+                <a href="#news">Новости</a>
+                <a href="#support">Поддержка</a>
+            </div>
+            <p class="footer-copy">© 2024 GameVault. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- SCREAMER -->
+    <div class="screamer-overlay" id="screamerOverlay">
+        <div class="screamer-inner">
+            <!-- Контейнер гифки + символов -->
+            <div class="screamer-frame">
+                <!-- Разбросанные символы вокруг гифки -->
+                <div class="screamer-symbols">
+                    <!-- 東から西へ 走り抜けろ -->
+                    <span class="sym sym-1">東</span>
+                    <span class="sym sym-2">か</span>
+                    <span class="sym sym-3">ら</span>
+                    <span class="sym sym-4">西</span>
+                    <span class="sym sym-5">へ</span>
+                    <span class="sym sym-6">走</span>
+                    <span class="sym sym-7">り</span>
+                    <span class="sym sym-8">抜</span>
+                    <span class="sym sym-9">け</span>
+                    <span class="sym sym-10">ろ</span>
+
+                    <!-- ジョジョの奇妙な冒険 第7部 -->
+                    <span class="sym sym-11">ジ</span>
+                    <span class="sym sym-12">ョ</span>
+                    <span class="sym sym-13">ジ</span>
+                    <span class="sym sym-14">ョ</span>
+                    <span class="sym sym-15">の</span>
+                    <span class="sym sym-16">奇</span>
+                    <span class="sym sym-17">妙</span>
+                    <span class="sym sym-18">な</span>
+                    <span class="sym sym-19">冒</span>
+                    <span class="sym sym-20">険</span>
+                    <span class="sym sym-21">第</span>
+                    <span class="sym sym-22">7</span>
+                    <span class="sym sym-23">部</span>
+
+                    <!-- スティール・ボール・ラン -->
+                    <span class="sym sym-24">ス</span>
+                    <span class="sym sym-25">テ</span>
+                    <span class="sym sym-26">ィ</span>
+                    <span class="sym sym-27">ー</span>
+                    <span class="sym sym-28">ル</span>
+                    <span class="sym sym-29">ボ</span>
+                    <span class="sym sym-30">ー</span>
+                    <span class="sym sym-31">ル</span>
+                    <span class="sym sym-32">ラ</span>
+                    <span class="sym sym-33">ン</span>
+                </div>
+
+                <!-- Картинка / gif скримера -->
+                <img src="assets/creepy.gif" class="screamer-gif">
+            </div>
+
+            <!-- Внизу оставляем только мигающий курсор как пасхалку -->
+            <div class="screamer-text">
+                <span class="hack-caret">_</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
